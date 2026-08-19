@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "apis": [
+    {
+      "identifier": "esputnik-com",
+      "source": "@esputnik-com/v1.0#5yowye1umazb2ffv",
+      "integrity": "sha512-9Py4Li+Pyfo1BR1UcXIrxt5S7dxqIf0ki9IiB3ngmGBLxO1WC0zPn196Rf4s+mhUsHyoCxmKaxfUYk9NvgTXsQ==",
+      "installerVersion": "6.1.3"
+    }
+  ]
+}

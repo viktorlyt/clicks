@@ -10,6 +10,7 @@
     "postbuild": "next-sitemap"
   },
   "dependencies": {
+    "@api/esputnik-com": "file:.api/apis/esputnik-com",
     "@contentful/rich-text-react-renderer": "^15.22.9",
     "@contentful/rich-text-types": "^16.8.3",
     "@formkit/auto-animate": "^0.8.2",
@@ -24,6 +25,7 @@
     "@radix-ui/react-toast": "^1.2.1",
     "@tabler/icons-react": "^3.28.1",
     "@tailwindcss/typography": "^0.5.14",
+    "axios": "^1.9.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "contentful": "^10.15.0",
