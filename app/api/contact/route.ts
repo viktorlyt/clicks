@@ -28,11 +28,7 @@ export async function POST(req: Request) {
 
       const mailOptions = {
         from: email,
-        to: "info@theclicks.ca",
-        // to: "v.lytvynenko@theclicks.ca",
-        // to: "viktorlyt@gmail.com",
-        cc: "sales@theclicks.ca",
-        // bcc: "v.lytvynenko@theclicks.ca",
+        to: process.env.ADMIN_EMAIL,
 
         subject: "Contact Form Submission",
         html: `
